@@ -1,4 +1,4 @@
-# Care Protect (UI)- Dev Documentaion
+# Care Precision (UI)- Dev Documentation
 
 ## Application structure
 
